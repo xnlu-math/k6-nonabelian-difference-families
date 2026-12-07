@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: 'If you use these data or programs, please cite the paper given under preferred-citation.'
+title: 'Difference families of block size 6 over non-abelian groups: data and programs'
+type: software
+authors:
+  - family-names: Lu
+    given-names: Xiao-Nan
+version: 1.0.0
+license: MIT
+repository-code: 'https://github.com/xnlu-math/k6-nonabelian-difference-families'
+abstract: 'Base blocks of the difference families, the developed Steiner systems S(2,6,v), and the programs that check them and prove the nonexistence results in the paper.'
+preferred-citation:
+  type: article
+  title: 'Difference families of block size 6 over non-abelian groups'
+  authors:
+    - family-names: Lu
+      given-names: Xiao-Nan
+  year: 2026

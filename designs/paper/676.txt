@@ -1,0 +1,38 @@
+# 1-rotational S(2,6,676) from the paper; the data below are the lists printed in the paper.
+order 676
+type 1-rotational
+group F25:Heis F25=F5[L^2+L+1] w=L
+# elements (u;xyz), u in F25 = F5(L), xyz in the Heisenberg group; (u;h)(u';h') = (u + L^x u'; h h') with x the first coordinate of h
+hole (1;000)  # Q = {(c;000) : c in F5}
+sigma (-u;xyz)
+rule theta-orbits
+[compact-masters]
+block (1+2L;002) (2+2L;100) (4;212) (4+3L;002) (3+3L;100) (1;212)
+block (0;000) (0;221) (2+3L;210) (4;121) (3+2L;210) (1;121)
+block (0;000) (0;012) (2+3L;120) (2;100) (3+2L;120) (3;100)
+block (0;000) (0;011) (0;211) (0;212) (4+L;112) (1+4L;112)
+block (0;000) (3+3L;120) (3+4L;021) (3L;011) (4;022) (3+2L;012)
+block (0;000) (1;010) (1+L;021) (2;001) (4L;020) (3+2L;011)
+short (0;111) (0;010)
+short (3;221) (2+3L;000)
+short (1;211) (4+L;000)
+short (4+3L;222) (2+3L;110)
+short (3;102) (1;200)
+short (1;102) (2;022)
+short (1+4L;120) (4+L;002)
+short (1;120) (2;020)
+short (3;201) (4;002)
+short (3+2L;112) (2+3L;200)
+short (3+2L;101) (4;212)
+short (1;122) (4+3L;111)
+short (4+4L;121) (3;200)
+short (2+3L;102) (3+2L;010)
+short (4+L;100) (2;220)
+short (2+3L;211) (1+3L;120)
+short (2;120) (4;112)
+short (L;202) (1;210)
+short (2;222) (2+3L;202)
+short (3;111) (2+3L;001)
+short (3;101) (2+3L;122)
+short (1+3L;112) (3;202)
+short (2L;221) (3+2L;222)

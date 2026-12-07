@@ -1,0 +1,20 @@
+# 1-rotational S(2,6,736) from the paper; the data below are the lists printed in the paper.
+order 736
+type 1-rotational
+group A x (R:Z3) A=Z5 R=F49[i^2+1] w=2
+# elements (c,x,a), c in A, x in R, a in Z_3; (c,x,a)(d,y,b) = (c + d, x + w^a y, a + b)
+hole (1,0,0)  # Q = {(c,0,0) : c in Z5}
+theta (-c,i*x,a)
+rule theta-orbits
+[compact-masters]
+block (0,0,0) (0,0,1) (1,3+i,1) (1,4+6i,1) (4,6+3i,1) (4,1+4i,1)
+block (0,0,0) (1,2+i,1) (1,5+6i,1) (2,0,2) (4,1+i,2) (4,6+6i,2)
+block (0,1+i,0) (0,6+6i,0) (3,4+5i,1) (3,3+2i,1) (4,5+i,2) (4,2+6i,2)
+block (0,0,0) (1,0,1) (2,5+i,1) (2,2+6i,1) (4,3,1) (4,4,1)
+block (0,6+3i,2) (0,1+i,1) (0,1+4i,2) (0,6+6i,1) (1,6,1) (1,1,1)
+block (0,0,0) (0,4+2i,2) (1,2+4i,1) (1,6,2) (3,5i,1) (4,5+6i,0)
+block (0,0,0) (0,5+4i,1) (1,3,1) (2,6+4i,1) (3,6i,2) (4,2i,0)
+block (0,0,0) (0,3+3i,1) (1,3+5i,1) (2,1,1) (3,4i,1) (4,2+2i,2)
+short (0,1,1) (0,2,2)
+short (0,2+i,1) (2,3,2)
+short (0,4+i,1) (3,1,0)

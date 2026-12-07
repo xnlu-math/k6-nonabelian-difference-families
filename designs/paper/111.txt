@@ -1,0 +1,15 @@
+# point-regular S(2,6,111) (Example A.1 of the paper); the data below are the lists printed in the paper.
+order 111
+type point-regular
+group Fq:Z3 q=37 w=10
+# elements (x,a), x in F_q, a in Z_3; (x,a)(y,b) = (x + w^a y, a + b)
+rule blocks+pairs
+[full]
+(0,0) (1,0) (22,0) (2,1) (26,1) (35,1)
+(0,0) (2,0) (20,0) (28,0) (7,1) (10,1)
+[pairs]
+1 32
+2 26
+13 36
+20 30
+25 28

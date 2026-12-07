@@ -1,0 +1,32 @@
+ 196  |Aut|=  195  Aut=G  generators checked
+ 201  |Aut|=  201  Aut=G  generators checked
+ 231  |Aut|=  231  Aut=G  generators checked
+ 286  |Aut|=  285  Aut=G  generators checked
+ 291  |Aut|=  291  Aut=G  generators checked
+ 316  |Aut|=  630  Aut=G : <sigma>, |sigma|=2  generators checked
+ 351  |Aut|=  702  Aut=G : <sigma>, |sigma|=2  generators checked
+ 376  |Aut|=  750  Aut=G : <sigma>, |sigma|=2  generators checked
+ 381  |Aut|=  381  Aut=G  generators checked
+ 406  |Aut|= 1620  Aut=G : <theta>, |theta|=4  generators checked
+ 466  |Aut|=  930  Aut=G : <sigma>, |sigma|=2  generators checked
+ 471  |Aut|=  471  Aut=G  generators checked
+ 526  |Aut|= 2100  Aut=G : <theta>, |theta|=4  generators checked
+ 556  |Aut|= 2220  Aut=G : <theta>, |theta|=4  generators checked
+ 586  |Aut|= 2340  Aut=G : <theta>, |theta|=4  generators checked
+ 621  |Aut|=  621  Aut=G  generators checked
+ 646  |Aut|= 1290  Aut=G : <sigma>, |sigma|=2  generators checked
+ 651  |Aut|= 1302  Aut=G : <sigma>, |sigma|=2  generators checked
+ 676  |Aut|= 1350  Aut=G : <sigma>, |sigma|=2  generators checked
+ 711  |Aut|= 1422  Aut=G : <sigma>, |sigma|=2  generators checked
+ 736  |Aut|= 2940  Aut=G : <theta>, |theta|=4  generators checked
+ 741  |Aut|= 1482  Aut=G : <sigma>, |sigma|=2  generators checked
+ 826  |Aut|= 1650  Aut=G : <sigma>, |sigma|=2  generators checked
+ 831  |Aut|=  831  Aut=G  generators checked
+ 856  |Aut|= 1710  Aut=G : <sigma>, |sigma|=2  generators checked
+ 861  |Aut|=  861  Aut=G  generators checked
+ 891  |Aut|= 1782  Aut=G : <sigma>, |sigma|=2  generators checked
+ 916  |Aut|= 3660  Aut=G : <theta>, |theta|=4  generators checked
+ 921  |Aut|=  921  Aut=G  generators checked
+ 946  |Aut|= 3780  Aut=G : <theta>, |theta|=4  generators checked
+ 976  |Aut|= 3900  Aut=G : <theta>, |theta|=4  generators checked
+ 981  |Aut|= 3924  Aut=G : <theta>, |theta|=4  generators checked

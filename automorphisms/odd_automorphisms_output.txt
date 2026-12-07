@@ -1,0 +1,32 @@
+ 196 |G|=195  p=3: 2/2 classes excluded;  p=13: 1/1 classes excluded
+ 201 |G|=201  p=3: 2/2 classes excluded;  p=11: 10/10 classes excluded;  p=67: 1/1 classes excluded
+ 231 |G|=231  p=3: 2/2 classes excluded;  p=5: 4/4 classes excluded;  p=7: 1/1 classes excluded
+ 286 |G|=285  p=3: 2/2 classes excluded;  p=19: 1/1 classes excluded
+ 291 |G|=291  p=3: 2/2 classes excluded;  p=97: 1/1 classes excluded
+ 316 |G|=315  p=3: 4/5 classes excluded (open: all 3 subgroups R have nu(R) >= 2);  p=7: 1/1 classes excluded
+ 351 |G|=351  p=3: 12/17 classes excluded (open: all 9 subgroups R have nu(R) >= 4);  p=13: 1/1 classes excluded
+ 376 |G|=375  p=3: 1/1 classes excluded;  p=5: 0/1 classes excluded (open: C of order 125, C^N of order 5)
+ 381 |G|=381  p=3: 2/2 classes excluded;  p=7: 6/6 classes excluded;  p=127: 1/1 classes excluded
+ 406 |G|=405  p=3: 0/0 classes excluded;  p=5: 0/1 classes excluded (open: fixed subgroup inside N)
+ 466 |G|=465  p=3: 2/2 classes excluded;  p=5: 4/4 classes excluded;  p=31: 0/1 classes excluded (open: C of order 155, C^N of order 5)
+ 471 |G|=471  p=3: 2/2 classes excluded;  p=13: 12/12 classes excluded;  p=157: 1/1 classes excluded
+ 526 |G|=525  p=3: 2/2 classes excluded;  p=5: 4/4 classes excluded;  p=7: 1/1 classes excluded
+ 556 |G|=555  p=3: 2/2 classes excluded;  p=37: 0/1 classes excluded (open: C of order 185, C^N of order 5)
+ 586 |G|=585  p=3: 4/5 classes excluded (open: all 3 subgroups R have nu(R) >= 2);  p=13: 1/1 classes excluded
+ 621 |G|=621  p=3: 3/3 classes excluded;  p=11: 10/10 classes excluded
+ 646 |G|=645  p=3: 2/2 classes excluded;  p=7: 6/6 classes excluded;  p=43: 0/1 classes excluded (open: C of order 215, C^N of order 5)
+ 651 |G|=651  p=3: 2/8 classes excluded (open: all 3 subgroups R have nu(R) >= 4);  p=5: 4/4 classes excluded;  p=7: 1/1 classes excluded;  p=31: 1/1 classes excluded
+ 676 |G|=675  p=3: 1/4 classes excluded (open: all 3 subgroups R have nu(R) >= 2; all 9 subgroups R have nu(R) >= 2);  p=5: 4/4 classes excluded
+ 711 |G|=711  p=3: 4/5 classes excluded (open: all 3 subgroups R have nu(R) >= 4);  p=13: 12/12 classes excluded;  p=79: 1/1 classes excluded
+ 736 |G|=735  p=3: 2/5 classes excluded (open: all 3 subgroups R have nu(R) >= 2);  p=7: 2/3 classes excluded (open: C of order 245, C^N of order 5)
+ 741 |G|=741  p=3: 2/8 classes excluded (open: all 3 subgroups R have nu(R) >= 4);  p=19: 1/1 classes excluded
+ 826 |G|=825  p=3: 0/0 classes excluded;  p=5: 20/24 classes excluded (open: C of order 275, C^N of order 5)
+ 831 |G|=831  p=3: 2/2 classes excluded;  p=23: 22/22 classes excluded;  p=277: 1/1 classes excluded
+ 856 |G|=855  p=3: 4/5 classes excluded (open: all 3 subgroups R have nu(R) >= 2);  p=19: 1/1 classes excluded
+ 861 |G|=861  p=3: 2/2 classes excluded;  p=5: 4/4 classes excluded;  p=7: 1/1 classes excluded
+ 891 |G|=891  p=3: 3/10 classes excluded (open: all 27 subgroups R have nu(R) >= 4; all 3 subgroups R have nu(R) >= 4; all 9 subgroups R have nu(R) >= 4);  p=5: 4/4 classes excluded
+ 916 |G|=915  p=3: 2/2 classes excluded;  p=5: 4/4 classes excluded;  p=61: 0/1 classes excluded (open: C of order 305, C^N of order 5)
+ 921 |G|=921  p=3: 2/2 classes excluded;  p=17: 16/16 classes excluded;  p=307: 1/1 classes excluded
+ 946 |G|=945  p=3: 4/11 classes excluded (open: all 3 subgroups R have nu(R) >= 2; all 9 subgroups R have nu(R) >= 2);  p=7: 1/1 classes excluded
+ 976 |G|=975  p=3: 0/2 classes excluded (open: all 3 subgroups R have nu(R) >= 2);  p=5: 4/4 classes excluded
+ 981 |G|=981  p=3: 4/5 classes excluded (open: all 3 subgroups R have nu(R) >= 4);  p=109: 1/1 classes excluded

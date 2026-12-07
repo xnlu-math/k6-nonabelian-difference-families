@@ -1,0 +1,15 @@
+# point-regular S(2,6,831) from the paper; the data below are the lists printed in the paper.
+order 831
+type point-regular
+group Fq:Z3 q=277 w=116
+# elements (x,a), x in F_q, a in Z_3; (x,a)(y,b) = (x + w^a y, a + b)
+mu (w*x,a)
+rule mu-rows
+[rows]
+L0(u)+L0(v): 4,61 7,21 28,133
+L0(u)+L1(v): 14,124 22,51 29,100 45,15 50,9
+mu^j S(x,y): 1,80 8,251 9,101 11,92 15,248 17,214 20,63 23,180 28,176 29,62 38,179 41,190 46,65 49,145 100,174
+S(x,y): 16,91 22,210 51,164 67,194 75,245 76,127 83,182 89,205
+[full]
+(0,0) (1,0) (16,2) (54,0) (132,2) (210,1)
+(0,0) (10,2) (30,0) (72,0) (92,1) (186,0)
