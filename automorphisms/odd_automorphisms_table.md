@@ -1,12 +1,12 @@
 # Automorphisms of odd prime order (with Lemmas B.1 and B.2 of the paper)
 
-For the groups of Section 4 and each odd prime $p$ dividing $|\mathrm{Aut}(G)|$: the entry `p: k/n` means that $k$ of the
-$n$ classes of automorphisms of order $p$ fixing $N$ (classes under conjugation by the stabilizer of $N$ in
-$\mathrm{Aut}(G)$) are excluded by Lemma B.1 ($p \ge 5$; together with Theorem 1.1, Corollary 2.6, and the
-nonexistence of the designs of order 21, 36, 66, 76, 81, 96, and 106) or by Lemma B.2 ($p = 3$). Computed by
+For the groups of Section 4 and each odd prime $`p`$ dividing $`|\mathrm{Aut}(G)|`$: the entry `p: k/n` means that $`k`$ of the
+$`n`$ classes of automorphisms of order $`p`$ fixing $`N`$ (classes under conjugation by the stabilizer of $`N`$ in
+$`\mathrm{Aut}(G)`$) are excluded by Lemma B.1 ($`p \ge 5`$; together with Theorem 1.1, Corollary 2.6, and the
+nonexistence of the designs of order 21, 36, 66, 76, 81, 96, and 106) or by Lemma B.2 ($`p = 3`$). Computed by
 `odd_automorphisms.sage`; raw output in `odd_automorphisms_output.txt`.
 
-| point-regular, $v = \vert G \vert$ | classes excluded |
+| point-regular, $`v = \vert G \vert`$ | classes excluded |
 |---|---|
 | 201 | 3: 2/2, 11: 10/10, 67: 1/1 |
 | 231 | 3: 2/2, 5: 4/4, 7: 1/1 |
@@ -24,7 +24,7 @@ nonexistence of the designs of order 21, 36, 66, 76, 81, 96, and 106) or by Lemm
 | 921 | 3: 2/2, 17: 16/16, 307: 1/1 |
 | 981 | 3: 4/5, 109: 1/1 |
 
-| 1-rotational, $v = \vert G \vert + 1$ | classes excluded |
+| 1-rotational, $`v = \vert G \vert + 1`$ | classes excluded |
 |---|---|
 | 196 | 3: 2/2, 13: 1/1 |
 | 286 | 3: 2/2, 19: 1/1 |
