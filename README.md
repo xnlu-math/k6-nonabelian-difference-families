@@ -1,6 +1,7 @@
 # Difference families of block size 6 over non-abelian groups: data and programs
 
-This repository accompanies the paper *Difference families of block size 6 over non-abelian groups*.
+This repository accompanies the paper *Difference families of block size 6 over non-abelian groups*,
+[arXiv:2612.11212](https://arxiv.org/abs/2612.11212).
 Theorem and section numbers refer to the paper. It contains (1) the designs and a program that checks them,
 (2) the programs for the non-existence results, (3) the computation of the possible numbers $`(f,s)`$ of
 short and full base blocks, and (4) the check of the automorphisms of odd prime order with Lemmas B.1 and B.2 (the table is `automorphisms/odd_automorphisms_table.md`). The programs used to search for the designs and certificates are not included.
