@@ -6,6 +6,7 @@ authors:
   - family-names: Lu
     given-names: Xiao-Nan
 version: 1.0.0
+date-released: '2026-12-08'
 license: MIT
 repository-code: 'https://github.com/xnlu-math/k6-nonabelian-difference-families'
 abstract: 'Base blocks of the difference families, the developed Steiner systems S(2,6,v), and the programs that check them and prove the nonexistence results in the paper.'
